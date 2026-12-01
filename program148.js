@@ -1,0 +1,24 @@
+function DisplayFactors(iNo)
+{
+    let iCnt =0 ;
+    console.log("Factors of :", iNo)
+
+    for(let iCnt =1 ; iCnt <= iNo/2 ; iCnt++)
+    {
+        if(iNo % iCnt == 0 )
+        {
+            console.log("Factor is :", iCnt);
+        }
+       
+
+    }
+
+}
+function main()
+{
+    
+    DisplayFactors(12)
+   
+}
+main()
+
